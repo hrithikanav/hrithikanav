@@ -22,7 +22,7 @@ Currently looking for a **Summer 2027 internship** in hardware, embedded systems
 
 ### A few more things about me
 
-- I teach math, science, and English to elementary and middle schoolers after school
+- I teach math, science, and English to K-12 students after school
 - I volunteer with the Society of Women Engineers to get young girls excited about engineering
 - I speak English, Malayalam, and Hindi
 - I'll happily tell you why everyone should get CPR certified ❤️
