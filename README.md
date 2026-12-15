@@ -1,16 +1,28 @@
 # Hi, I'm Hrithika 👋
 
-I study Computer Engineering at San José State University and like building hardware, from circuit boards to robots. I'm especially interested in medical devices, and I'm looking for a Summer 2027 internship in hardware, embedded systems, or medical devices.
+I'm a Computer Engineering junior at San José State University who likes building things you can actually hold: circuit boards, robots, and the occasional LED that refuses to light up. I'm especially into medical devices, and I'm planning on a master's in Biomedical Engineering.
 
-**Skills:** C++ · Python · KiCad · LTspice · PCB design · Soldering · 3D printing
+Currently looking for a **Summer 2027 internship** in hardware, embedded systems, robotics, or medical devices 🔌
 
-### Projects
+### Things I've built
 
-- [LM386 Stereo Audio Amplifier](https://github.com/hrithikanav/lm386-stereo-audio-amplifier): designed, laid out, soldered, and tested a stereo amplifier PCB
-- [Autonomous IR Beacon Robot](https://github.com/hrithikanav/ir-beacon-robot): team robot that finds infrared beacons and clears one from an arena
-- [Wind Turbine Design](https://github.com/hrithikanav/wind-turbine-design): lightweight turbine with a 3D-printed blade, tested for power and stiffness
-- [555 Timer Traffic Light](https://github.com/hrithikanav/555-timer-traffic-light): timing circuit that alternates LEDs like a traffic signal
+- **[LM386 Stereo Audio Amplifier](https://github.com/hrithikanav/lm386-stereo-audio-amplifier):** took it from a KiCad schematic to a soldered PCB that turns a laptop's tiny 15 mV signal into actual speaker sound
+- **[Autonomous IR Beacon Robot](https://github.com/hrithikanav/ir-beacon-robot):** our team's robot hunts down infrared beacons on its own. Best run: 15.6 seconds, second-fastest in the class (we lost first by 0.3 seconds and I'm still thinking about it)
+- **[Wind Turbine Design](https://github.com/hrithikanav/wind-turbine-design):** 3D-printed blade on a 150 g tower, the lightest in our lab section
+- **[555 Timer Traffic Light](https://github.com/hrithikanav/555-timer-traffic-light):** a timing circuit that blinks LEDs like a traffic signal. The red LED quit halfway through, so it's technically a two-color traffic light 🚦
 
-Outside of class, I'm in the Society of Women Engineers, and I'll happily tell you why everyone should get CPR certified.
+### What I work with
+
+- **Code:** C++, Python
+- **Hardware:** circuit design, PCB layout, soldering, debugging things that should work but don't
+- **Tools:** KiCad, LTspice, CAD, 3D printing
+- **Lab:** oscilloscope, function generator, power meter
+
+### A few more things about me
+
+- I teach math, science, and English to elementary and middle schoolers after school
+- I volunteer with the Society of Women Engineers to get young girls excited about engineering
+- I speak English, Malayalam, and Hindi
+- I'll happily tell you why everyone should get CPR certified ❤️
 
 📫 hrithika.naveen1@gmail.com
