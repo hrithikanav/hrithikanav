@@ -1,3 +1,5 @@
+<img width="1584" height="396" alt="17a23d38-2456-45ee-afd0-324d69227251" src="https://github.com/user-attachments/assets/3def6290-2e08-4a72-aa36-21a9e0fd8a0f" />
+
 # Hi, I'm Hrithika 👋
 
 I'm a Computer Engineering junior at San José State University who likes building things you can actually hold: circuit boards, robots, and the occasional LED that refuses to light up. I'm especially into medical devices, and I'm planning on a master's in Biomedical Engineering.
