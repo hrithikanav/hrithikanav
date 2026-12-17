@@ -1,15 +1,15 @@
 # Hi, I'm Hrithika 👋
 
-I'm a Computer Engineering junior at San José State University who likes building things you can actually hold: circuit boards, robots, and the occasional LED that refuses to light up. I'm especially into medical devices, and I'm planning on a master's in Biomedical Engineering.
+I'm a Computer Engineering junior at San José State University who likes building things you can actually hold: circuit boards, robots, and more 
 
 Currently looking for a **Summer 2027 internship** in hardware, embedded systems, robotics, or medical devices 
 
 ### Things I've built
 
 - **[LM386 Stereo Audio Amplifier](https://github.com/hrithikanav/lm386-stereo-audio-amplifier):** took it from a KiCad schematic to a soldered PCB that turns a laptop's tiny 15 mV signal into actual speaker sound
-- **[Autonomous IR Beacon Robot](https://github.com/hrithikanav/ir-beacon-robot):** our team's robot hunts down infrared beacons on its own. Best run: 15.6 seconds, second-fastest in the class (we lost first by 0.3 seconds and I'm still thinking about it)
+- **[Autonomous IR Beacon Robot](https://github.com/hrithikanav/ir-beacon-robot):** our team's robot hunts down infrared beacons on its own. Best run: 15.6 seconds
 - **[Wind Turbine Design](https://github.com/hrithikanav/wind-turbine-design):** 3D-printed blade on a 150 g tower, the lightest in our lab section
-- **[555 Timer Traffic Light](https://github.com/hrithikanav/555-timer-traffic-light):** a timing circuit that blinks LEDs like a traffic signal. The red LED quit halfway through, so it's technically a two-color traffic light 
+- **[555 Timer Traffic Light](https://github.com/hrithikanav/555-timer-traffic-light):** a timing circuit that blinks LEDs like a traffic signal
 
 ### What I work with
 
@@ -18,11 +18,5 @@ Currently looking for a **Summer 2027 internship** in hardware, embedded systems
 - **Tools:** KiCad, LTspice, CAD, 3D printing
 - **Lab:** oscilloscope, function generator, power meter
 
-### A few more things about me
-
-- I teach math, science, and English to K-12 students after school
-- I volunteer with the Society of Women Engineers to get young girls excited about engineering
-- I speak English, Malayalam, and Hindi
-- I'll happily tell you why everyone should get CPR certified ❤️
 
 📫 hrithika.naveen1@gmail.com
